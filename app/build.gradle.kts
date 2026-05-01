@@ -61,7 +61,7 @@ android {
     namespace = "chat.stoat"
 
     defaultConfig {
-        applicationId = "chat.revolt"
+        applicationId = "com.fortunaone.app"
         minSdk = libs.versions.minSdk.get().toInt()
         targetSdk = libs.versions.targetSdk.get().toInt()
         versionCode = Integer.parseInt("001_004_000".replace("_", ""), 10)
@@ -108,7 +108,7 @@ android {
             resValue(
                 "string",
                 "app_name",
-                buildproperty("build.debug.app_name", "RVX_DEBUG_APP_NAME")!!
+                buildproperty("build.debug.app_name", "RVX_DEBUG_APP_NAME") ?: "Fortuna One Debug"
             )
 
             buildConfigField(
